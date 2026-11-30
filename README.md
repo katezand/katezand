@@ -1,7 +1,7 @@
 <div align="center">
 <img src="portrait.png" width="200" alt="Ekaterina">
 
-# Hello, I'm Ekaterina!
+## Hello, I'm Ekaterina!
 
 **Computer Science &nbsp; · &nbsp; Software Design & Architecture &nbsp; · &nbsp; Human-Computer Interaction &nbsp;**
 
@@ -13,7 +13,7 @@
 
 <div align="center">
 
-### Languages & Technologies
+#### Languages & Technologies
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" width="33" alt="C++"/>
 &nbsp;
