@@ -1,5 +1,5 @@
 <div align="center">
-<img src="portrait.png" width="200" alt="Ekaterina">
+<img src="assets/portrait.png" width="200" alt="Ekaterina">
 
 ## Hello, I'm Ekaterina!
 
@@ -30,5 +30,9 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="33" alt="SQLite"/>
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="33" alt="Git"/>
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/uml/uml-original.svg" width="32" height="32" alt="UML" />
+&nbsp;
+<img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="32" height="32" alt="Draw.io" />
 
 </div>
