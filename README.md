@@ -31,8 +31,8 @@
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="33" alt="Git"/>
 &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/uml/uml-original.svg" width="32" height="32" alt="UML" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/UML_logo.svg" width="33" height="33" alt="UML" />
 &nbsp;
-<img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="32" height="32" alt="Draw.io" />
+<img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="33" height="33" alt="Draw.io" />
 
 </div>
