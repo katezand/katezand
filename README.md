@@ -27,12 +27,10 @@
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="33" alt="React"/>
 &nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="33" alt="SQLite"/>
+<img src="https://skillicons.dev/icons?i=mysql&theme=light" width="33" alt="MySQL" />
 &nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="33" alt="Git"/>
 &nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/UML_logo.svg" width="33" height="33" alt="UML" />
-&nbsp;
-<img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" width="33" height="33" alt="Draw.io" />
 
 </div>
