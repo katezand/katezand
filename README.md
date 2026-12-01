@@ -32,5 +32,10 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="33" alt="Git"/>
 &nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/UML_logo.svg" width="33" height="33" alt="UML" />
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="33" alt="Pandas" />
+&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="33" alt="NumPy" />
+&nbsp;
 
 </div>
