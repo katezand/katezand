@@ -1,5 +1,5 @@
 <div align="center">
-<img src="assets/portrait.png" width="200" alt="Ekaterina">
+<img src="./assets/portrait.png" width="200" alt="Ekaterina">
 
 ## Hello, I'm Ekaterina!
 
